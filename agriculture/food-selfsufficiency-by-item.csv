@@ -1,0 +1,15 @@
+﻿品目,自給率_パーセント,分類
+item,rate_percent,category
+米,99,grain
+小麦,17,grain
+大豆,7,grain
+野菜,80,vegetable
+果実,37,fruit
+牛肉,39,livestock
+豚肉,49,livestock
+鶏肉,64,livestock
+鶏卵,97,livestock
+牛乳・乳製品,63,dairy
+魚介類,52,seafood
+砂糖類,36,other
+油脂類,3,other
