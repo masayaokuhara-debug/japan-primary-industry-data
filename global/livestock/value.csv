@@ -1979,6 +1979,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2229020,1000 Int$
 2016,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2270090,1000 Int$
 2017,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2312621,1000 Int$
+2018,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2336774,1000 Int$
+2019,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2336691,1000 Int$
+2020,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2357915,1000 Int$
+2021,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2348759,1000 Int$
+2022,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2357082,1000 Int$
+2023,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2366654,1000 Int$
+2024,DNK,デンマーク,Denmark,牛乳（合計）,"Milk, Total",value,2367902,1000 Int$
 1990,ECU,エクアドル,Ecuador,牛乳（合計）,"Milk, Total",value,438191,1000 Int$
 1991,ECU,エクアドル,Ecuador,牛乳（合計）,"Milk, Total",value,450561,1000 Int$
 1992,ECU,エクアドル,Ecuador,牛乳（合計）,"Milk, Total",value,466503,1000 Int$
@@ -2109,6 +2116,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,1013681,1000 Int$
 2016,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,1011080,1000 Int$
 2017,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,1001161,1000 Int$
+2018,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,997881,1000 Int$
+2019,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,988094,1000 Int$
+2020,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,1001477,1000 Int$
+2021,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,963328,1000 Int$
+2022,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,939932,1000 Int$
+2023,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,931763,1000 Int$
+2024,FIN,フィンランド,Finland,牛乳（合計）,"Milk, Total",value,919370,1000 Int$
 1990,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,11221172,1000 Int$
 1991,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,10174571,1000 Int$
 1992,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,10017313,1000 Int$
@@ -2137,6 +2151,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,10871504,1000 Int$
 2016,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,11146945,1000 Int$
 2017,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,11122448,1000 Int$
+2018,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,10919621,1000 Int$
+2019,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,10925719,1000 Int$
+2020,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,11037884,1000 Int$
+2021,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,10848240,1000 Int$
+2022,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,10785922,1000 Int$
+2023,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,10522020,1000 Int$
+2024,FRA,フランス,France,牛乳（合計）,"Milk, Total",value,10601789,1000 Int$
 1990,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,13044569,1000 Int$
 1991,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,12108418,1000 Int$
 1992,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,11662764,1000 Int$
@@ -2165,6 +2186,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,13612490,1000 Int$
 2016,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,13605846,1000 Int$
 2017,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,13574072,1000 Int$
+2018,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,13780632,1000 Int$
+2019,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,13777643,1000 Int$
+2020,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,13813740,1000 Int$
+2021,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,13539925,1000 Int$
+2022,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,13494767,1000 Int$
+2023,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,14166339,1000 Int$
+2024,DEU,ドイツ,Germany,牛乳（合計）,"Milk, Total",value,14068413,1000 Int$
 1990,GHA,ガーナ,Ghana,牛乳（合計）,"Milk, Total",value,8656,1000 Int$
 1991,GHA,ガーナ,Ghana,牛乳（合計）,"Milk, Total",value,11745,1000 Int$
 1992,GHA,ガーナ,Ghana,牛乳（合計）,"Milk, Total",value,11191,1000 Int$
@@ -2228,6 +2256,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,1003642,1000 Int$
 2016,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,976254,1000 Int$
 2017,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,982647,1000 Int$
+2018,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,947686,1000 Int$
+2019,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,1014061,1000 Int$
+2020,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,1027391,1000 Int$
+2021,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,1044317,1000 Int$
+2022,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,1032876,1000 Int$
+2023,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,1014974,1000 Int$
+2024,GRC,ギリシャ,Greece,牛乳（合計）,"Milk, Total",value,1003647,1000 Int$
 1990,IND,インド,India,牛乳（合計）,"Milk, Total",value,25888728,1000 Int$
 1991,IND,インド,India,牛乳（合計）,"Milk, Total",value,26012233,1000 Int$
 1992,IND,インド,India,牛乳（合計）,"Milk, Total",value,27105196,1000 Int$
@@ -2396,6 +2431,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,5006074,1000 Int$
 2016,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,4863495,1000 Int$
 2017,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,5111327,1000 Int$
+2018,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,5590520,1000 Int$
+2019,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,5662899,1000 Int$
+2020,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,5748206,1000 Int$
+2021,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,5950950,1000 Int$
+2022,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,5939283,1000 Int$
+2023,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,5884478,1000 Int$
+2024,ITA,イタリア,Italy,牛乳（合計）,"Milk, Total",value,5939982,1000 Int$
 1990,JPN,日本,Japan,牛乳（合計）,"Milk, Total",value,3408010,1000 Int$
 1991,JPN,日本,Japan,牛乳（合計）,"Milk, Total",value,3437051,1000 Int$
 1992,JPN,日本,Japan,牛乳（合計）,"Milk, Total",value,3569100,1000 Int$
@@ -2669,6 +2711,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,5649054,1000 Int$
 2016,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,6069276,1000 Int$
 2017,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,6063498,1000 Int$
+2018,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,6018347,1000 Int$
+2019,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,6236178,1000 Int$
+2020,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,6232214,1000 Int$
+2021,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,6096464,1000 Int$
+2022,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,6255727,1000 Int$
+2023,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,6310290,1000 Int$
+2024,NLD,オランダ,Netherlands (Kingdom of the),牛乳（合計）,"Milk, Total",value,6186377,1000 Int$
 1990,NZL,ニュージーランド,New Zealand,牛乳（合計）,"Milk, Total",value,3124882,1000 Int$
 1991,NZL,ニュージーランド,New Zealand,牛乳（合計）,"Milk, Total",value,3275529,1000 Int$
 1992,NZL,ニュージーランド,New Zealand,牛乳（合計）,"Milk, Total",value,3350020,1000 Int$
@@ -2907,6 +2956,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,5515999,1000 Int$
 2016,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,5515050,1000 Int$
 2017,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,5540367,1000 Int$
+2018,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,5901146,1000 Int$
+2019,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,6039448,1000 Int$
+2020,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,6172368,1000 Int$
+2021,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,6197088,1000 Int$
+2022,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,6333515,1000 Int$
+2023,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,6447459,1000 Int$
+2024,POL,ポーランド,Poland,牛乳（合計）,"Milk, Total",value,6679656,1000 Int$
 1990,KOR,韓国,Republic of Korea,牛乳（合計）,"Milk, Total",value,730110,1000 Int$
 1991,KOR,韓国,Republic of Korea,牛乳（合計）,"Milk, Total",value,728714,1000 Int$
 1992,KOR,韓国,Republic of Korea,牛乳（合計）,"Milk, Total",value,761191,1000 Int$
@@ -3073,6 +3129,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3402651,1000 Int$
 2016,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3524033,1000 Int$
 2017,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3493689,1000 Int$
+2018,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3635382,1000 Int$
+2019,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3694878,1000 Int$
+2020,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3745605,1000 Int$
+2021,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3752996,1000 Int$
+2022,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3657201,1000 Int$
+2023,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3687540,1000 Int$
+2024,ESP,スペイン,Spain,牛乳（合計）,"Milk, Total",value,3699086,1000 Int$
 1990,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1459860,1000 Int$
 1991,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1331685,1000 Int$
 1992,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1303803,1000 Int$
@@ -3101,6 +3164,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1220572,1000 Int$
 2016,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1191026,1000 Int$
 2017,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1172157,1000 Int$
+2018,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1148674,1000 Int$
+2019,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1125436,1000 Int$
+2020,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1153880,1000 Int$
+2021,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1157825,1000 Int$
+2022,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1150592,1000 Int$
+2023,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1172936,1000 Int$
+2024,SWE,スウェーデン,Sweden,牛乳（合計）,"Milk, Total",value,1165187,1000 Int$
 1990,THA,タイ,Thailand,牛乳（合計）,"Milk, Total",value,54215,1000 Int$
 1991,THA,タイ,Thailand,牛乳（合計）,"Milk, Total",value,59199,1000 Int$
 1992,THA,タイ,Thailand,牛乳（合計）,"Milk, Total",value,55769,1000 Int$
