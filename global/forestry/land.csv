@@ -43,7 +43,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 1994,AUS,オーストラリア,Australia,森林面積,Forest land,land,133908,1000 ha
 1995,AUS,オーストラリア,Australia,森林面積,Forest land,land,133741,1000 ha
 1996,AUS,オーストラリア,Australia,森林面積,Forest land,land,133574,1000 ha
-1997,AUS,オーストラリア,Australia,森林面積,Forest land,land,133407,1000 ha
+1997,AUS,オーストラリア,Australia,森林面積,Forest land,land,133408,1000 ha
 1998,AUS,オーストラリア,Australia,森林面積,Forest land,land,133241,1000 ha
 1999,AUS,オーストラリア,Australia,森林面積,Forest land,land,133074,1000 ha
 2000,AUS,オーストラリア,Australia,森林面積,Forest land,land,132907,1000 ha
@@ -70,7 +70,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,AUS,オーストラリア,Australia,森林面積,Forest land,land,133345,1000 ha
 2022,AUS,オーストラリア,Australia,森林面積,Forest land,land,133399,1000 ha
 2023,AUS,オーストラリア,Australia,森林面積,Forest land,land,133453,1000 ha
-2024,AUS,オーストラリア,Australia,森林面積,Forest land,land,133507,1000 ha
+2024,AUS,オーストラリア,Australia,森林面積,Forest land,land,133508,1000 ha
 2025,AUS,オーストラリア,Australia,森林面積,Forest land,land,133562,1000 ha
 1990,BGD,バングラデシュ,Bangladesh,森林面積,Forest land,land,1985,1000 ha
 1991,BGD,バングラデシュ,Bangladesh,森林面積,Forest land,land,1979,1000 ha
@@ -229,7 +229,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2000,CHN,中国,"China, mainland",森林面積,Forest land,land,177001,1000 ha
 2001,CHN,中国,"China, mainland",森林面積,Forest land,land,179362,1000 ha
 2002,CHN,中国,"China, mainland",森林面積,Forest land,land,181723,1000 ha
-2003,CHN,中国,"China, mainland",森林面積,Forest land,land,184083,1000 ha
+2003,CHN,中国,"China, mainland",森林面積,Forest land,land,184084,1000 ha
 2004,CHN,中国,"China, mainland",森林面積,Forest land,land,186444,1000 ha
 2005,CHN,中国,"China, mainland",森林面積,Forest land,land,188805,1000 ha
 2006,CHN,中国,"China, mainland",森林面積,Forest land,land,191166,1000 ha
@@ -302,7 +302,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2001,DNK,デンマーク,Denmark,森林面積,Forest land,land,573,1000 ha
 2002,DNK,デンマーク,Denmark,森林面積,Forest land,land,575,1000 ha
 2003,DNK,デンマーク,Denmark,森林面積,Forest land,land,576,1000 ha
-2004,DNK,デンマーク,Denmark,森林面積,Forest land,land,577,1000 ha
+2004,DNK,デンマーク,Denmark,森林面積,Forest land,land,578,1000 ha
 2005,DNK,デンマーク,Denmark,森林面積,Forest land,land,579,1000 ha
 2006,DNK,デンマーク,Denmark,森林面積,Forest land,land,580,1000 ha
 2007,DNK,デンマーク,Denmark,森林面積,Forest land,land,582,1000 ha
@@ -904,7 +904,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 1994,MYS,マレーシア,Malaysia,森林面積,Forest land,land,20248,1000 ha
 1995,MYS,マレーシア,Malaysia,森林面積,Forest land,land,20155,1000 ha
 1996,MYS,マレーシア,Malaysia,森林面積,Forest land,land,20062,1000 ha
-1997,MYS,マレーシア,Malaysia,森林面積,Forest land,land,19969,1000 ha
+1997,MYS,マレーシア,Malaysia,森林面積,Forest land,land,19970,1000 ha
 1998,MYS,マレーシア,Malaysia,森林面積,Forest land,land,19877,1000 ha
 1999,MYS,マレーシア,Malaysia,森林面積,Forest land,land,19784,1000 ha
 2000,MYS,マレーシア,Malaysia,森林面積,Forest land,land,19691,1000 ha
@@ -1577,7 +1577,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,THA,タイ,Thailand,森林面積,Forest land,land,20200,1000 ha
 2022,THA,タイ,Thailand,森林面積,Forest land,land,20062,1000 ha
 2023,THA,タイ,Thailand,森林面積,Forest land,land,19924,1000 ha
-2024,THA,タイ,Thailand,森林面積,Forest land,land,19785,1000 ha
+2024,THA,タイ,Thailand,森林面積,Forest land,land,19786,1000 ha
 2025,THA,タイ,Thailand,森林面積,Forest land,land,19647,1000 ha
 1990,TUR,トルコ,Türkiye,森林面積,Forest land,land,19783,1000 ha
 1991,TUR,トルコ,Türkiye,森林面積,Forest land,land,19820,1000 ha
