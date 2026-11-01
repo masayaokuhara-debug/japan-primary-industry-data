@@ -29,12 +29,12 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2016,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,119903,1000 ha
 2017,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,118877,1000 ha
 2018,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,117849,1000 ha
-2019,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,104092,1000 ha
-2020,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,90335,1000 ha
-2021,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,76579,1000 ha
-2022,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,74228,1000 ha
-2023,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,80531,1000 ha
-2024,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,80799,1000 ha
+2019,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,118967,1000 ha
+2020,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,120085,1000 ha
+2021,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,121203,1000 ha
+2022,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,118853,1000 ha
+2023,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,125156,1000 ha
+2024,ARG,アルゼンチン,Argentina,農地,Agricultural land,land,125424,1000 ha
 1990,AUS,オーストラリア,Australia,農地,Agricultural land,land,464437,1000 ha
 1991,AUS,オーストラリア,Australia,農地,Agricultural land,land,462782,1000 ha
 1992,AUS,オーストラリア,Australia,農地,Agricultural land,land,466004,1000 ha
@@ -5258,12 +5258,12 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2016,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,77827,1000 ha
 2017,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,76254,1000 ha
 2018,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,74681,1000 ha
-2019,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,59050,1000 ha
-2020,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,43419,1000 ha
-2021,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,27787,1000 ha
-2022,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,26005,1000 ha
-2023,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,32241,1000 ha
-2024,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,31863,1000 ha
+2019,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,73925,1000 ha
+2020,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,73168,1000 ha
+2021,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,72412,1000 ha
+2022,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,70630,1000 ha
+2023,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,76866,1000 ha
+2024,ARG,アルゼンチン,Argentina,永年牧草地,Permanent meadows and pastures,land,76488,1000 ha
 1990,AUS,オーストラリア,Australia,永年牧草地,Permanent meadows and pastures,land,447300,1000 ha
 1991,AUS,オーストラリア,Australia,永年牧草地,Permanent meadows and pastures,land,445400,1000 ha
 1992,AUS,オーストラリア,Australia,永年牧草地,Permanent meadows and pastures,land,449600,1000 ha
