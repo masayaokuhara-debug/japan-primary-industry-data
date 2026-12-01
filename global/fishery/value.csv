@@ -34,6 +34,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,ARG,アルゼンチン,Argentina,養殖生産額,Aquaculture value,value,24774,1000 USD
 2022,ARG,アルゼンチン,Argentina,養殖生産額,Aquaculture value,value,89250,1000 USD
 2023,ARG,アルゼンチン,Argentina,養殖生産額,Aquaculture value,value,127838,1000 USD
+2024,ARG,アルゼンチン,Argentina,養殖生産額,Aquaculture value,value,135467,1000 USD
 1990,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,74581,1000 USD
 1991,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,77002,1000 USD
 1992,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,89979,1000 USD
@@ -61,13 +62,14 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2014,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,716151,1000 USD
 2015,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,669326,1000 USD
 2016,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,755079,1000 USD
-2017,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,822431,1000 USD
-2018,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,931707,1000 USD
-2019,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,888016,1000 USD
-2020,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,961171,1000 USD
-2021,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,1280648,1000 USD
-2022,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,1135648,1000 USD
-2023,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,1154638,1000 USD
+2017,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,921503,1000 USD
+2018,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,967533,1000 USD
+2019,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,925167,1000 USD
+2020,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,989112,1000 USD
+2021,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,1467880,1000 USD
+2022,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,1398188,1000 USD
+2023,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,1272956,1000 USD
+2024,AUS,オーストラリア,Australia,養殖生産額,Aquaculture value,value,1425049,1000 USD
 1990,BGD,バングラデシュ,Bangladesh,養殖生産額,Aquaculture value,value,309822,1000 USD
 1991,BGD,バングラデシュ,Bangladesh,養殖生産額,Aquaculture value,value,317630,1000 USD
 1992,BGD,バングラデシュ,Bangladesh,養殖生産額,Aquaculture value,value,360980,1000 USD
@@ -102,6 +104,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,BGD,バングラデシュ,Bangladesh,養殖生産額,Aquaculture value,value,6554381,1000 USD
 2022,BGD,バングラデシュ,Bangladesh,養殖生産額,Aquaculture value,value,6486918,1000 USD
 2023,BGD,バングラデシュ,Bangladesh,養殖生産額,Aquaculture value,value,6083733,1000 USD
+2024,BGD,バングラデシュ,Bangladesh,養殖生産額,Aquaculture value,value,5922889,1000 USD
 1990,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,78634,1000 USD
 1991,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,49630,1000 USD
 1992,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,62895,1000 USD
@@ -120,22 +123,23 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2005,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,444620,1000 USD
 2006,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,468848,1000 USD
 2007,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,594825,1000 USD
-2008,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,850879,1000 USD
-2009,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1012645,1000 USD
-2010,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1307579,1000 USD
-2011,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1543337,1000 USD
-2012,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1451746,1000 USD
-2013,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1328749,1000 USD
-2014,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1544966,1000 USD
-2015,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1228320,1000 USD
-2016,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1132568,1000 USD
-2017,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1299315,1000 USD
-2018,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1230955,1000 USD
-2019,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1197207,1000 USD
-2020,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1057928,1000 USD
-2021,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1184620,1000 USD
-2022,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1551723,1000 USD
-2023,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1883772,1000 USD
+2008,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,850890,1000 USD
+2009,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1012655,1000 USD
+2010,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1307590,1000 USD
+2011,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1543356,1000 USD
+2012,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1451762,1000 USD
+2013,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1328764,1000 USD
+2014,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1544979,1000 USD
+2015,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1228330,1000 USD
+2016,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1132588,1000 USD
+2017,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1299336,1000 USD
+2018,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1230974,1000 USD
+2019,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1197229,1000 USD
+2020,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1057945,1000 USD
+2021,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1184641,1000 USD
+2022,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1551745,1000 USD
+2023,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,1883655,1000 USD
+2024,BRA,ブラジル,Brazil,養殖生産額,Aquaculture value,value,2019233,1000 USD
 1990,CAN,カナダ,Canada,養殖生産額,Aquaculture value,value,167642,1000 USD
 1991,CAN,カナダ,Canada,養殖生産額,Aquaculture value,value,174059,1000 USD
 1992,CAN,カナダ,Canada,養殖生産額,Aquaculture value,value,185771,1000 USD
@@ -170,6 +174,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,CAN,カナダ,Canada,養殖生産額,Aquaculture value,value,1067585,1000 USD
 2022,CAN,カナダ,Canada,養殖生産額,Aquaculture value,value,1033739,1000 USD
 2023,CAN,カナダ,Canada,養殖生産額,Aquaculture value,value,934357,1000 USD
+2024,CAN,カナダ,Canada,養殖生産額,Aquaculture value,value,1000876,1000 USD
 1990,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,170191,1000 USD
 1991,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,232813,1000 USD
 1992,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,287379,1000 USD
@@ -199,11 +204,12 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2016,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,7901136,1000 USD
 2017,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,10412180,1000 USD
 2018,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,10498982,1000 USD
-2019,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,10958060,1000 USD
-2020,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,8462705,1000 USD
-2021,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,9050789,1000 USD
-2022,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,11582111,1000 USD
-2023,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,11420399,1000 USD
+2019,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,10958390,1000 USD
+2020,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,8463035,1000 USD
+2021,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,9051699,1000 USD
+2022,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,11587691,1000 USD
+2023,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,11424042,1000 USD
+2024,CHL,チリ,Chile,養殖生産額,Aquaculture value,value,10606783,1000 USD
 1990,CHN,中国,"China, mainland",養殖生産額,Aquaculture value,value,8744277,1000 USD
 1991,CHN,中国,"China, mainland",養殖生産額,Aquaculture value,value,9574821,1000 USD
 1992,CHN,中国,"China, mainland",養殖生産額,Aquaculture value,value,11028386,1000 USD
@@ -237,7 +243,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,CHN,中国,"China, mainland",養殖生産額,Aquaculture value,value,187658920,1000 USD
 2021,CHN,中国,"China, mainland",養殖生産額,Aquaculture value,value,199308125,1000 USD
 2022,CHN,中国,"China, mainland",養殖生産額,Aquaculture value,value,210487372,1000 USD
-2023,CHN,中国,"China, mainland",養殖生産額,Aquaculture value,value,225409042,1000 USD
+2023,CHN,中国,"China, mainland",養殖生産額,Aquaculture value,value,225484608,1000 USD
+2024,CHN,中国,"China, mainland",養殖生産額,Aquaculture value,value,246435976,1000 USD
 1990,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,263,1000 USD
 1991,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,662,1000 USD
 1992,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,886,1000 USD
@@ -267,11 +274,12 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2016,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,14883,1000 USD
 2017,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,15896,1000 USD
 2018,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,18742,1000 USD
-2019,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,19201,1000 USD
-2020,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,26642,1000 USD
-2021,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,38243,1000 USD
-2022,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,37846,1000 USD
-2023,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,45368,1000 USD
+2019,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,19200,1000 USD
+2020,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,26702,1000 USD
+2021,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,38238,1000 USD
+2022,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,37898,1000 USD
+2023,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,45362,1000 USD
+2024,CIV,コートジボワール,Côte d'Ivoire,養殖生産額,Aquaculture value,value,31749,1000 USD
 1990,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,154144,1000 USD
 1991,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,162557,1000 USD
 1992,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,218664,1000 USD
@@ -302,10 +310,11 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2017,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,118781,1000 USD
 2018,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,136813,1000 USD
 2019,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,138748,1000 USD
-2020,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,125068,1000 USD
-2021,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,137926,1000 USD
-2022,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,115747,1000 USD
-2023,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,140424,1000 USD
+2020,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,125139,1000 USD
+2021,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,138000,1000 USD
+2022,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,115812,1000 USD
+2023,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,140492,1000 USD
+2024,DEU,ドイツ,Germany,養殖生産額,Aquaculture value,value,130717,1000 USD
 1990,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,153537,1000 USD
 1991,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,137153,1000 USD
 1992,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,140778,1000 USD
@@ -316,30 +325,31 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 1997,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,141030,1000 USD
 1998,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,141952,1000 USD
 1999,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,144312,1000 USD
-2000,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,146871,1000 USD
-2001,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,149610,1000 USD
-2002,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,112310,1000 USD
-2003,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,104074,1000 USD
-2004,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,131419,1000 USD
-2005,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,122765,1000 USD
-2006,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,130501,1000 USD
-2007,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,108453,1000 USD
-2008,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,128777,1000 USD
-2009,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,123208,1000 USD
-2010,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,133078,1000 USD
-2011,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,148305,1000 USD
-2012,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,117006,1000 USD
-2013,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,145371,1000 USD
-2014,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,137438,1000 USD
-2015,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,130630,1000 USD
-2016,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,136442,1000 USD
-2017,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,142437,1000 USD
-2018,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,138936,1000 USD
-2019,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,144539,1000 USD
-2020,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,153722,1000 USD
-2021,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,153674,1000 USD
-2022,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,144561,1000 USD
+2000,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,146920,1000 USD
+2001,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,149660,1000 USD
+2002,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,112321,1000 USD
+2003,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,104079,1000 USD
+2004,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,131449,1000 USD
+2005,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,122777,1000 USD
+2006,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,130485,1000 USD
+2007,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,108387,1000 USD
+2008,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,128808,1000 USD
+2009,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,123269,1000 USD
+2010,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,132973,1000 USD
+2011,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,148271,1000 USD
+2012,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,119123,1000 USD
+2013,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,147824,1000 USD
+2014,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,143216,1000 USD
+2015,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,132753,1000 USD
+2016,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,135157,1000 USD
+2017,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,147011,1000 USD
+2018,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,144675,1000 USD
+2019,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,144981,1000 USD
+2020,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,149267,1000 USD
+2021,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,148789,1000 USD
+2022,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,141513,1000 USD
 2023,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,144020,1000 USD
+2024,DNK,デンマーク,Denmark,養殖生産額,Aquaculture value,value,124105,1000 USD
 1990,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,314705,1000 USD
 1991,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,513317,1000 USD
 1992,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,615753,1000 USD
@@ -366,14 +376,15 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2013,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,1763885,1000 USD
 2014,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,1962454,1000 USD
 2015,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,2304894,1000 USD
-2016,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,2340084,1000 USD
-2017,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,2506181,1000 USD
-2018,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,3002344,1000 USD
-2019,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,2601631,1000 USD
-2020,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,3284844,1000 USD
-2021,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,3254542,1000 USD
-2022,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,4098710,1000 USD
-2023,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,4504014,1000 USD
+2016,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,2340015,1000 USD
+2017,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,2506101,1000 USD
+2018,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,3002272,1000 USD
+2019,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,2601523,1000 USD
+2020,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,3284740,1000 USD
+2021,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,3254562,1000 USD
+2022,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,4103938,1000 USD
+2023,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,4511945,1000 USD
+2024,ECU,エクアドル,Ecuador,養殖生産額,Aquaculture value,value,4445897,1000 USD
 1990,EGY,エジプト,Egypt,養殖生産額,Aquaculture value,value,124602,1000 USD
 1991,EGY,エジプト,Egypt,養殖生産額,Aquaculture value,value,107174,1000 USD
 1992,EGY,エジプト,Egypt,養殖生産額,Aquaculture value,value,107273,1000 USD
@@ -407,7 +418,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,EGY,エジプト,Egypt,養殖生産額,Aquaculture value,value,3042455,1000 USD
 2021,EGY,エジプト,Egypt,養殖生産額,Aquaculture value,value,3698051,1000 USD
 2022,EGY,エジプト,Egypt,養殖生産額,Aquaculture value,value,3609007,1000 USD
-2023,EGY,エジプト,Egypt,養殖生産額,Aquaculture value,value,2257860,1000 USD
+2023,EGY,エジプト,Egypt,養殖生産額,Aquaculture value,value,3177922,1000 USD
+2024,EGY,エジプト,Egypt,養殖生産額,Aquaculture value,value,2168459,1000 USD
 1990,ESP,スペイン,Spain,養殖生産額,Aquaculture value,value,315086,1000 USD
 1991,ESP,スペイン,Spain,養殖生産額,Aquaculture value,value,310131,1000 USD
 1992,ESP,スペイン,Spain,養殖生産額,Aquaculture value,value,216485,1000 USD
@@ -441,7 +453,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,ESP,スペイン,Spain,養殖生産額,Aquaculture value,value,654714,1000 USD
 2021,ESP,スペイン,Spain,養殖生産額,Aquaculture value,value,772997,1000 USD
 2022,ESP,スペイン,Spain,養殖生産額,Aquaculture value,value,854532,1000 USD
-2023,ESP,スペイン,Spain,養殖生産額,Aquaculture value,value,871506,1000 USD
+2023,ESP,スペイン,Spain,養殖生産額,Aquaculture value,value,870316,1000 USD
+2024,ESP,スペイン,Spain,養殖生産額,Aquaculture value,value,926701,1000 USD
 1993,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,70,1000 USD
 1994,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,82,1000 USD
 1995,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,132,1000 USD
@@ -469,10 +482,11 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2017,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,162,1000 USD
 2018,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,213,1000 USD
 2019,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,674,1000 USD
-2020,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,699,1000 USD
-2021,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,1867,1000 USD
-2022,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,2558,1000 USD
-2023,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,11126,1000 USD
+2020,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,453,1000 USD
+2021,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,662,1000 USD
+2022,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,593,1000 USD
+2023,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,1577,1000 USD
+2024,ETH,エチオピア,Ethiopia,養殖生産額,Aquaculture value,value,1383,1000 USD
 1990,FIN,フィンランド,Finland,養殖生産額,Aquaculture value,value,92928,1000 USD
 1991,FIN,フィンランド,Finland,養殖生産額,Aquaculture value,value,95620,1000 USD
 1992,FIN,フィンランド,Finland,養殖生産額,Aquaculture value,value,83442,1000 USD
@@ -507,6 +521,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,FIN,フィンランド,Finland,養殖生産額,Aquaculture value,value,77768,1000 USD
 2022,FIN,フィンランド,Finland,養殖生産額,Aquaculture value,value,98401,1000 USD
 2023,FIN,フィンランド,Finland,養殖生産額,Aquaculture value,value,92513,1000 USD
+2024,FIN,フィンランド,Finland,養殖生産額,Aquaculture value,value,93680,1000 USD
 1990,FRA,フランス,France,養殖生産額,Aquaculture value,value,527595,1000 USD
 1991,FRA,フランス,France,養殖生産額,Aquaculture value,value,496843,1000 USD
 1992,FRA,フランス,France,養殖生産額,Aquaculture value,value,563360,1000 USD
@@ -535,12 +550,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,FRA,フランス,France,養殖生産額,Aquaculture value,value,687577,1000 USD
 2016,FRA,フランス,France,養殖生産額,Aquaculture value,value,797726,1000 USD
 2017,FRA,フランス,France,養殖生産額,Aquaculture value,value,865242,1000 USD
-2018,FRA,フランス,France,養殖生産額,Aquaculture value,value,812977,1000 USD
-2019,FRA,フランス,France,養殖生産額,Aquaculture value,value,858076,1000 USD
-2020,FRA,フランス,France,養殖生産額,Aquaculture value,value,825162,1000 USD
-2021,FRA,フランス,France,養殖生産額,Aquaculture value,value,922532,1000 USD
-2022,FRA,フランス,France,養殖生産額,Aquaculture value,value,820780,1000 USD
-2023,FRA,フランス,France,養殖生産額,Aquaculture value,value,978312,1000 USD
+2018,FRA,フランス,France,養殖生産額,Aquaculture value,value,813019,1000 USD
+2019,FRA,フランス,France,養殖生産額,Aquaculture value,value,858117,1000 USD
+2020,FRA,フランス,France,養殖生産額,Aquaculture value,value,825344,1000 USD
+2021,FRA,フランス,France,養殖生産額,Aquaculture value,value,922803,1000 USD
+2022,FRA,フランス,France,養殖生産額,Aquaculture value,value,821212,1000 USD
+2023,FRA,フランス,France,養殖生産額,Aquaculture value,value,978755,1000 USD
+2024,FRA,フランス,France,養殖生産額,Aquaculture value,value,971170,1000 USD
 1990,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,199940,1000 USD
 1991,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,227892,1000 USD
 1992,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,227611,1000 USD
@@ -552,29 +568,30 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 1998,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,427874,1000 USD
 1999,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,478531,1000 USD
 2000,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,461129,1000 USD
-2001,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,512713,1000 USD
-2002,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,544258,1000 USD
-2003,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,517363,1000 USD
-2004,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,593300,1000 USD
-2005,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,619340,1000 USD
-2006,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,768725,1000 USD
-2007,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,934161,1000 USD
-2008,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,967103,1000 USD
-2009,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,780730,1000 USD
-2010,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,799732,1000 USD
-2011,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1055070,1000 USD
-2012,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,943952,1000 USD
-2013,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1250456,1000 USD
-2014,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1368834,1000 USD
-2015,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1108035,1000 USD
-2016,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1132384,1000 USD
-2017,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1467929,1000 USD
-2018,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1283742,1000 USD
-2019,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1473721,1000 USD
-2020,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1303625,1000 USD
-2021,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1605031,1000 USD
-2022,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1632887,1000 USD
-2023,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1481747,1000 USD
+2001,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,512771,1000 USD
+2002,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,544348,1000 USD
+2003,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,517473,1000 USD
+2004,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,593423,1000 USD
+2005,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,619463,1000 USD
+2006,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,768864,1000 USD
+2007,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,934311,1000 USD
+2008,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,967391,1000 USD
+2009,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,781122,1000 USD
+2010,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,800118,1000 USD
+2011,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1055471,1000 USD
+2012,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,944347,1000 USD
+2013,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1250925,1000 USD
+2014,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1369328,1000 USD
+2015,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1108539,1000 USD
+2016,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1132776,1000 USD
+2017,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1467094,1000 USD
+2018,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1296391,1000 USD
+2019,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1473413,1000 USD
+2020,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1300966,1000 USD
+2021,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1603341,1000 USD
+2022,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1631783,1000 USD
+2023,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1556293,1000 USD
+2024,GBR,イギリス,United Kingdom of Great Britain and Northern Ireland,養殖生産額,Aquaculture value,value,1830197,1000 USD
 1990,GHA,ガーナ,Ghana,養殖生産額,Aquaculture value,value,400,1000 USD
 1991,GHA,ガーナ,Ghana,養殖生産額,Aquaculture value,value,558,1000 USD
 1992,GHA,ガーナ,Ghana,養殖生産額,Aquaculture value,value,624,1000 USD
@@ -608,7 +625,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,GHA,ガーナ,Ghana,養殖生産額,Aquaculture value,value,219686,1000 USD
 2021,GHA,ガーナ,Ghana,養殖生産額,Aquaculture value,value,298836,1000 USD
 2022,GHA,ガーナ,Ghana,養殖生産額,Aquaculture value,value,282010,1000 USD
-2023,GHA,ガーナ,Ghana,養殖生産額,Aquaculture value,value,234483,1000 USD
+2023,GHA,ガーナ,Ghana,養殖生産額,Aquaculture value,value,272817,1000 USD
+2024,GHA,ガーナ,Ghana,養殖生産額,Aquaculture value,value,243162,1000 USD
 1990,GRC,ギリシャ,Greece,養殖生産額,Aquaculture value,value,63135,1000 USD
 1991,GRC,ギリシャ,Greece,養殖生産額,Aquaculture value,value,94970,1000 USD
 1992,GRC,ギリシャ,Greece,養殖生産額,Aquaculture value,value,177196,1000 USD
@@ -642,7 +660,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,GRC,ギリシャ,Greece,養殖生産額,Aquaculture value,value,633058,1000 USD
 2021,GRC,ギリシャ,Greece,養殖生産額,Aquaculture value,value,774361,1000 USD
 2022,GRC,ギリシャ,Greece,養殖生産額,Aquaculture value,value,899321,1000 USD
-2023,GRC,ギリシャ,Greece,養殖生産額,Aquaculture value,value,747944,1000 USD
+2023,GRC,ギリシャ,Greece,養殖生産額,Aquaculture value,value,748106,1000 USD
+2024,GRC,ギリシャ,Greece,養殖生産額,Aquaculture value,value,750373,1000 USD
 1990,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,1482269,1000 USD
 1991,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,1722172,1000 USD
 1992,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,1822806,1000 USD
@@ -674,9 +693,10 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2018,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,13542888,1000 USD
 2019,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,13217756,1000 USD
 2020,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,12022006,1000 USD
-2021,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,13940461,1000 USD
-2022,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,14343145,1000 USD
-2023,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,13479007,1000 USD
+2021,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,13940496,1000 USD
+2022,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,14343280,1000 USD
+2023,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,13478668,1000 USD
+2024,IDN,インドネシア,Indonesia,養殖生産額,Aquaculture value,value,13752301,1000 USD
 1990,IND,インド,India,養殖生産額,Aquaculture value,value,1613555,1000 USD
 1991,IND,インド,India,養殖生産額,Aquaculture value,value,1588553,1000 USD
 1992,IND,インド,India,養殖生産額,Aquaculture value,value,1619271,1000 USD
@@ -698,9 +718,9 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2008,IND,インド,India,養殖生産額,Aquaculture value,value,6051394,1000 USD
 2009,IND,インド,India,養殖生産額,Aquaculture value,value,5488475,1000 USD
 2010,IND,インド,India,養殖生産額,Aquaculture value,value,7010085,1000 USD
-2011,IND,インド,India,養殖生産額,Aquaculture value,value,7508979,1000 USD
-2012,IND,インド,India,養殖生産額,Aquaculture value,value,8809790,1000 USD
-2013,IND,インド,India,養殖生産額,Aquaculture value,value,10010380,1000 USD
+2011,IND,インド,India,養殖生産額,Aquaculture value,value,7509091,1000 USD
+2012,IND,インド,India,養殖生産額,Aquaculture value,value,8809977,1000 USD
+2013,IND,インド,India,養殖生産額,Aquaculture value,value,10010397,1000 USD
 2014,IND,インド,India,養殖生産額,Aquaculture value,value,10570229,1000 USD
 2015,IND,インド,India,養殖生産額,Aquaculture value,value,10436633,1000 USD
 2016,IND,インド,India,養殖生産額,Aquaculture value,value,10647451,1000 USD
@@ -711,6 +731,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,IND,インド,India,養殖生産額,Aquaculture value,value,25455834,1000 USD
 2022,IND,インド,India,養殖生産額,Aquaculture value,value,26262210,1000 USD
 2023,IND,インド,India,養殖生産額,Aquaculture value,value,27792508,1000 USD
+2024,IND,インド,India,養殖生産額,Aquaculture value,value,28379937,1000 USD
 1990,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,61094,1000 USD
 1991,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,54366,1000 USD
 1992,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,58042,1000 USD
@@ -738,13 +759,14 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2014,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,967036,1000 USD
 2015,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1029004,1000 USD
 2016,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1193422,1000 USD
-2017,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1274340,1000 USD
-2018,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1598910,1000 USD
-2019,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1638667,1000 USD
-2020,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1719143,1000 USD
-2021,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1739456,1000 USD
-2022,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1956644,1000 USD
-2023,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,2136490,1000 USD
+2017,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1376935,1000 USD
+2018,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1670183,1000 USD
+2019,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1697364,1000 USD
+2020,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1866928,1000 USD
+2021,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,1903084,1000 USD
+2022,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,2093705,1000 USD
+2023,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,2226945,1000 USD
+2024,IRN,イラン,Iran (Islamic Republic of),養殖生産額,Aquaculture value,value,2441574,1000 USD
 1990,ISR,イスラエル,Israel,養殖生産額,Aquaculture value,value,39819,1000 USD
 1991,ISR,イスラエル,Israel,養殖生産額,Aquaculture value,value,40391,1000 USD
 1992,ISR,イスラエル,Israel,養殖生産額,Aquaculture value,value,32418,1000 USD
@@ -779,6 +801,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,ISR,イスラエル,Israel,養殖生産額,Aquaculture value,value,81141,1000 USD
 2022,ISR,イスラエル,Israel,養殖生産額,Aquaculture value,value,76485,1000 USD
 2023,ISR,イスラエル,Israel,養殖生産額,Aquaculture value,value,67194,1000 USD
+2024,ISR,イスラエル,Israel,養殖生産額,Aquaculture value,value,88020,1000 USD
 1990,ITA,イタリア,Italy,養殖生産額,Aquaculture value,value,336511,1000 USD
 1991,ITA,イタリア,Italy,養殖生産額,Aquaculture value,value,372040,1000 USD
 1992,ITA,イタリア,Italy,養殖生産額,Aquaculture value,value,381872,1000 USD
@@ -813,6 +836,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,ITA,イタリア,Italy,養殖生産額,Aquaculture value,value,710386,1000 USD
 2022,ITA,イタリア,Italy,養殖生産額,Aquaculture value,value,580160,1000 USD
 2023,ITA,イタリア,Italy,養殖生産額,Aquaculture value,value,627790,1000 USD
+2024,ITA,イタリア,Italy,養殖生産額,Aquaculture value,value,429313,1000 USD
 1990,JPN,日本,Japan,養殖生産額,Aquaculture value,value,4508827,1000 USD
 1991,JPN,日本,Japan,養殖生産額,Aquaculture value,value,5002456,1000 USD
 1992,JPN,日本,Japan,養殖生産額,Aquaculture value,value,5124519,1000 USD
@@ -846,7 +870,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,JPN,日本,Japan,養殖生産額,Aquaculture value,value,4883596,1000 USD
 2021,JPN,日本,Japan,養殖生産額,Aquaculture value,value,4985270,1000 USD
 2022,JPN,日本,Japan,養殖生産額,Aquaculture value,value,5360290,1000 USD
-2023,JPN,日本,Japan,養殖生産額,Aquaculture value,value,5024660,1000 USD
+2023,JPN,日本,Japan,養殖生産額,Aquaculture value,value,5033749,1000 USD
+2024,JPN,日本,Japan,養殖生産額,Aquaculture value,value,4215658,1000 USD
 1990,KEN,ケニア,Kenya,養殖生産額,Aquaculture value,value,3554,1000 USD
 1991,KEN,ケニア,Kenya,養殖生産額,Aquaculture value,value,2962,1000 USD
 1992,KEN,ケニア,Kenya,養殖生産額,Aquaculture value,value,2217,1000 USD
@@ -880,7 +905,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,KEN,ケニア,Kenya,養殖生産額,Aquaculture value,value,70791,1000 USD
 2021,KEN,ケニア,Kenya,養殖生産額,Aquaculture value,value,81625,1000 USD
 2022,KEN,ケニア,Kenya,養殖生産額,Aquaculture value,value,77124,1000 USD
-2023,KEN,ケニア,Kenya,養殖生産額,Aquaculture value,value,73620,1000 USD
+2023,KEN,ケニア,Kenya,養殖生産額,Aquaculture value,value,128959,1000 USD
+2024,KEN,ケニア,Kenya,養殖生産額,Aquaculture value,value,81453,1000 USD
 1990,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,636583,1000 USD
 1991,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,715570,1000 USD
 1992,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,894881,1000 USD
@@ -909,12 +935,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,2159853,1000 USD
 2016,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,2302603,1000 USD
 2017,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,2924195,1000 USD
-2018,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,3134890,1000 USD
+2018,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,3134853,1000 USD
 2019,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,2753417,1000 USD
-2020,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,2778817,1000 USD
-2021,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,3249640,1000 USD
+2020,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,2780462,1000 USD
+2021,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,3248493,1000 USD
 2022,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,3117342,1000 USD
-2023,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,2882816,1000 USD
+2023,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,2917550,1000 USD
+2024,KOR,韓国,Republic of Korea,養殖生産額,Aquaculture value,value,3174563,1000 USD
 1990,MAR,モロッコ,Morocco,養殖生産額,Aquaculture value,value,3659,1000 USD
 1991,MAR,モロッコ,Morocco,養殖生産額,Aquaculture value,value,6290,1000 USD
 1992,MAR,モロッコ,Morocco,養殖生産額,Aquaculture value,value,6958,1000 USD
@@ -948,7 +975,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,MAR,モロッコ,Morocco,養殖生産額,Aquaculture value,value,9002,1000 USD
 2021,MAR,モロッコ,Morocco,養殖生産額,Aquaculture value,value,15061,1000 USD
 2022,MAR,モロッコ,Morocco,養殖生産額,Aquaculture value,value,16430,1000 USD
-2023,MAR,モロッコ,Morocco,養殖生産額,Aquaculture value,value,18875,1000 USD
+2023,MAR,モロッコ,Morocco,養殖生産額,Aquaculture value,value,18685,1000 USD
+2024,MAR,モロッコ,Morocco,養殖生産額,Aquaculture value,value,35908,1000 USD
 1990,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,402,1000 USD
 1991,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,635,1000 USD
 1992,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,3119,1000 USD
@@ -977,12 +1005,13 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2015,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,31873,1000 USD
 2016,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,71455,1000 USD
 2017,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,84233,1000 USD
-2018,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,68791,1000 USD
-2019,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,46763,1000 USD
-2020,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,55448,1000 USD
-2021,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,44789,1000 USD
-2022,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,89681,1000 USD
-2023,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,77509,1000 USD
+2018,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,68827,1000 USD
+2019,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,47071,1000 USD
+2020,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,55873,1000 USD
+2021,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,46197,1000 USD
+2022,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,90451,1000 USD
+2023,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,78320,1000 USD
+2024,MDG,マダガスカル,Madagascar,養殖生産額,Aquaculture value,value,109970,1000 USD
 1990,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,36453,1000 USD
 1991,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,41291,1000 USD
 1992,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,57740,1000 USD
@@ -1014,9 +1043,10 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2018,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,811567,1000 USD
 2019,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,1131289,1000 USD
 2020,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,924662,1000 USD
-2021,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,906067,1000 USD
+2021,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,1089067,1000 USD
 2022,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,1087018,1000 USD
-2023,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,1130115,1000 USD
+2023,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,1135848,1000 USD
+2024,MEX,メキシコ,Mexico,養殖生産額,Aquaculture value,value,1215048,1000 USD
 1990,MMR,ミャンマー,Myanmar,養殖生産額,Aquaculture value,value,27970,1000 USD
 1991,MMR,ミャンマー,Myanmar,養殖生産額,Aquaculture value,value,35043,1000 USD
 1992,MMR,ミャンマー,Myanmar,養殖生産額,Aquaculture value,value,155724,1000 USD
@@ -1050,7 +1080,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,MMR,ミャンマー,Myanmar,養殖生産額,Aquaculture value,value,1889181,1000 USD
 2021,MMR,ミャンマー,Myanmar,養殖生産額,Aquaculture value,value,1900115,1000 USD
 2022,MMR,ミャンマー,Myanmar,養殖生産額,Aquaculture value,value,2036767,1000 USD
-2023,MMR,ミャンマー,Myanmar,養殖生産額,Aquaculture value,value,2039280,1000 USD
+2023,MMR,ミャンマー,Myanmar,養殖生産額,Aquaculture value,value,2052952,1000 USD
+2024,MMR,ミャンマー,Myanmar,養殖生産額,Aquaculture value,value,2799931,1000 USD
 1990,MYS,マレーシア,Malaysia,養殖生産額,Aquaculture value,value,45656,1000 USD
 1991,MYS,マレーシア,Malaysia,養殖生産額,Aquaculture value,value,58530,1000 USD
 1992,MYS,マレーシア,Malaysia,養殖生産額,Aquaculture value,value,81497,1000 USD
@@ -1085,6 +1116,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,MYS,マレーシア,Malaysia,養殖生産額,Aquaculture value,value,828903,1000 USD
 2022,MYS,マレーシア,Malaysia,養殖生産額,Aquaculture value,value,913691,1000 USD
 2023,MYS,マレーシア,Malaysia,養殖生産額,Aquaculture value,value,980776,1000 USD
+2024,MYS,マレーシア,Malaysia,養殖生産額,Aquaculture value,value,991466,1000 USD
 1990,NGA,ナイジェリア,Nigeria,養殖生産額,Aquaculture value,value,9645,1000 USD
 1991,NGA,ナイジェリア,Nigeria,養殖生産額,Aquaculture value,value,23400,1000 USD
 1992,NGA,ナイジェリア,Nigeria,養殖生産額,Aquaculture value,value,42755,1000 USD
@@ -1118,7 +1150,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,NGA,ナイジェリア,Nigeria,養殖生産額,Aquaculture value,value,752930,1000 USD
 2021,NGA,ナイジェリア,Nigeria,養殖生産額,Aquaculture value,value,793553,1000 USD
 2022,NGA,ナイジェリア,Nigeria,養殖生産額,Aquaculture value,value,745236,1000 USD
-2023,NGA,ナイジェリア,Nigeria,養殖生産額,Aquaculture value,value,781641,1000 USD
+2023,NGA,ナイジェリア,Nigeria,養殖生産額,Aquaculture value,value,781719,1000 USD
+2024,NGA,ナイジェリア,Nigeria,養殖生産額,Aquaculture value,value,779955,1000 USD
 1990,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,65168,1000 USD
 1991,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,58960,1000 USD
 1992,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,64538,1000 USD
@@ -1148,11 +1181,12 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2016,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,95591,1000 USD
 2017,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,107920,1000 USD
 2018,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,117594,1000 USD
-2019,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,107357,1000 USD
-2020,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,105493,1000 USD
-2021,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,125163,1000 USD
-2022,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,115698,1000 USD
+2019,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,113626,1000 USD
+2020,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,111318,1000 USD
+2021,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,133235,1000 USD
+2022,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,123069,1000 USD
 2023,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,128999,1000 USD
+2024,NLD,オランダ,Netherlands (Kingdom of the),養殖生産額,Aquaculture value,value,1373419,1000 USD
 1990,NOR,ノルウェー,Norway,養殖生産額,Aquaculture value,value,774870,1000 USD
 1991,NOR,ノルウェー,Norway,養殖生産額,Aquaculture value,value,669842,1000 USD
 1992,NOR,ノルウェー,Norway,養殖生産額,Aquaculture value,value,625201,1000 USD
@@ -1187,6 +1221,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,NOR,ノルウェー,Norway,養殖生産額,Aquaculture value,value,9363850,1000 USD
 2022,NOR,ノルウェー,Norway,養殖生産額,Aquaculture value,value,11260837,1000 USD
 2023,NOR,ノルウェー,Norway,養殖生産額,Aquaculture value,value,10815082,1000 USD
+2024,NOR,ノルウェー,Norway,養殖生産額,Aquaculture value,value,10281914,1000 USD
 1990,NZL,ニュージーランド,New Zealand,養殖生産額,Aquaculture value,value,24341,1000 USD
 1991,NZL,ニュージーランド,New Zealand,養殖生産額,Aquaculture value,value,31421,1000 USD
 1992,NZL,ニュージーランド,New Zealand,養殖生産額,Aquaculture value,value,32410,1000 USD
@@ -1221,6 +1256,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,NZL,ニュージーランド,New Zealand,養殖生産額,Aquaculture value,value,863755,1000 USD
 2022,NZL,ニュージーランド,New Zealand,養殖生産額,Aquaculture value,value,885170,1000 USD
 2023,NZL,ニュージーランド,New Zealand,養殖生産額,Aquaculture value,value,986356,1000 USD
+2024,NZL,ニュージーランド,New Zealand,養殖生産額,Aquaculture value,value,987276,1000 USD
 1990,PAK,パキスタン,Pakistan,養殖生産額,Aquaculture value,value,9019,1000 USD
 1991,PAK,パキスタン,Pakistan,養殖生産額,Aquaculture value,value,10933,1000 USD
 1992,PAK,パキスタン,Pakistan,養殖生産額,Aquaculture value,value,12139,1000 USD
@@ -1255,6 +1291,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,PAK,パキスタン,Pakistan,養殖生産額,Aquaculture value,value,174592,1000 USD
 2022,PAK,パキスタン,Pakistan,養殖生産額,Aquaculture value,value,141870,1000 USD
 2023,PAK,パキスタン,Pakistan,養殖生産額,Aquaculture value,value,142492,1000 USD
+2024,PAK,パキスタン,Pakistan,養殖生産額,Aquaculture value,value,263126,1000 USD
 1990,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,21741,1000 USD
 1991,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,36099,1000 USD
 1992,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,27870,1000 USD
@@ -1287,8 +1324,9 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2019,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,523313,1000 USD
 2020,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,442244,1000 USD
 2021,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,412771,1000 USD
-2022,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,452612,1000 USD
-2023,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,381327,1000 USD
+2022,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,452613,1000 USD
+2023,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,381372,1000 USD
+2024,PER,ペルー,Peru,養殖生産額,Aquaculture value,value,401599,1000 USD
 1990,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,856535,1000 USD
 1991,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,823713,1000 USD
 1992,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,1004935,1000 USD
@@ -1318,11 +1356,12 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2016,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,1919122,1000 USD
 2017,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,1998500,1000 USD
 2018,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2094538,1000 USD
-2019,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2274835,1000 USD
-2020,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2304345,1000 USD
-2021,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2610205,1000 USD
-2022,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2276204,1000 USD
-2023,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2229411,1000 USD
+2019,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2274845,1000 USD
+2020,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2304355,1000 USD
+2021,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2610215,1000 USD
+2022,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2276219,1000 USD
+2023,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2229426,1000 USD
+2024,PHL,フィリピン,Philippines,養殖生産額,Aquaculture value,value,2015310,1000 USD
 1990,POL,ポーランド,Poland,養殖生産額,Aquaculture value,value,50600,1000 USD
 1991,POL,ポーランド,Poland,養殖生産額,Aquaculture value,value,56300,1000 USD
 1992,POL,ポーランド,Poland,養殖生産額,Aquaculture value,value,58702,1000 USD
@@ -1357,6 +1396,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,POL,ポーランド,Poland,養殖生産額,Aquaculture value,value,146189,1000 USD
 2022,POL,ポーランド,Poland,養殖生産額,Aquaculture value,value,195687,1000 USD
 2023,POL,ポーランド,Poland,養殖生産額,Aquaculture value,value,201001,1000 USD
+2024,POL,ポーランド,Poland,養殖生産額,Aquaculture value,value,199784,1000 USD
 1992,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,214395,1000 USD
 1993,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,195257,1000 USD
 1994,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,184195,1000 USD
@@ -1386,9 +1426,10 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2018,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,792203,1000 USD
 2019,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,971906,1000 USD
 2020,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,1321629,1000 USD
-2021,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,1489289,1000 USD
-2022,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,1715850,1000 USD
-2023,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,1784487,1000 USD
+2021,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,1489322,1000 USD
+2022,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,1715875,1000 USD
+2023,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,2133786,1000 USD
+2024,RUS,ロシア,Russian Federation,養殖生産額,Aquaculture value,value,2095183,1000 USD
 1990,SAU,サウジアラビア,Saudi Arabia,養殖生産額,Aquaculture value,value,5608,1000 USD
 1991,SAU,サウジアラビア,Saudi Arabia,養殖生産額,Aquaculture value,value,6742,1000 USD
 1992,SAU,サウジアラビア,Saudi Arabia,養殖生産額,Aquaculture value,value,8242,1000 USD
@@ -1422,7 +1463,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,SAU,サウジアラビア,Saudi Arabia,養殖生産額,Aquaculture value,value,757947,1000 USD
 2021,SAU,サウジアラビア,Saudi Arabia,養殖生産額,Aquaculture value,value,856670,1000 USD
 2022,SAU,サウジアラビア,Saudi Arabia,養殖生産額,Aquaculture value,value,885424,1000 USD
-2023,SAU,サウジアラビア,Saudi Arabia,養殖生産額,Aquaculture value,value,1008789,1000 USD
+2023,SAU,サウジアラビア,Saudi Arabia,養殖生産額,Aquaculture value,value,1016685,1000 USD
+2024,SAU,サウジアラビア,Saudi Arabia,養殖生産額,Aquaculture value,value,1170910,1000 USD
 1990,SWE,スウェーデン,Sweden,養殖生産額,Aquaculture value,value,31732,1000 USD
 1991,SWE,スウェーデン,Sweden,養殖生産額,Aquaculture value,value,31886,1000 USD
 1992,SWE,スウェーデン,Sweden,養殖生産額,Aquaculture value,value,22850,1000 USD
@@ -1456,7 +1498,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,SWE,スウェーデン,Sweden,養殖生産額,Aquaculture value,value,40307,1000 USD
 2021,SWE,スウェーデン,Sweden,養殖生産額,Aquaculture value,value,53672,1000 USD
 2022,SWE,スウェーデン,Sweden,養殖生産額,Aquaculture value,value,60712,1000 USD
-2023,SWE,スウェーデン,Sweden,養殖生産額,Aquaculture value,value,51419,1000 USD
+2023,SWE,スウェーデン,Sweden,養殖生産額,Aquaculture value,value,51444,1000 USD
+2024,SWE,スウェーデン,Sweden,養殖生産額,Aquaculture value,value,48853,1000 USD
 1990,THA,タイ,Thailand,養殖生産額,Aquaculture value,value,775799,1000 USD
 1991,THA,タイ,Thailand,養殖生産額,Aquaculture value,value,1097743,1000 USD
 1992,THA,タイ,Thailand,養殖生産額,Aquaculture value,value,1169848,1000 USD
@@ -1490,7 +1533,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,THA,タイ,Thailand,養殖生産額,Aquaculture value,value,3050837,1000 USD
 2021,THA,タイ,Thailand,養殖生産額,Aquaculture value,value,2998430,1000 USD
 2022,THA,タイ,Thailand,養殖生産額,Aquaculture value,value,2942811,1000 USD
-2023,THA,タイ,Thailand,養殖生産額,Aquaculture value,value,2801251,1000 USD
+2023,THA,タイ,Thailand,養殖生産額,Aquaculture value,value,2801253,1000 USD
+2024,THA,タイ,Thailand,養殖生産額,Aquaculture value,value,2929650,1000 USD
 1990,TUR,トルコ,Türkiye,養殖生産額,Aquaculture value,value,31380,1000 USD
 1991,TUR,トルコ,Türkiye,養殖生産額,Aquaculture value,value,48920,1000 USD
 1992,TUR,トルコ,Türkiye,養殖生産額,Aquaculture value,value,54412,1000 USD
@@ -1525,6 +1569,7 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,TUR,トルコ,Türkiye,養殖生産額,Aquaculture value,value,2088315,1000 USD
 2022,TUR,トルコ,Türkiye,養殖生産額,Aquaculture value,value,2540835,1000 USD
 2023,TUR,トルコ,Türkiye,養殖生産額,Aquaculture value,value,2834856,1000 USD
+2024,TUR,トルコ,Türkiye,養殖生産額,Aquaculture value,value,3231942,1000 USD
 1990,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,426,1000 USD
 1991,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,477,1000 USD
 1992,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,447,1000 USD
@@ -1557,8 +1602,9 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2019,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,62374,1000 USD
 2020,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,67604,1000 USD
 2021,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,99872,1000 USD
-2022,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,114036,1000 USD
-2023,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,133685,1000 USD
+2022,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,114034,1000 USD
+2023,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,133632,1000 USD
+2024,TZA,タンザニア,United Republic of Tanzania,養殖生産額,Aquaculture value,value,153083,1000 USD
 1992,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,153256,1000 USD
 1993,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,156232,1000 USD
 1994,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,106564,1000 USD
@@ -1586,11 +1632,12 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2016,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,35100,1000 USD
 2017,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,36668,1000 USD
 2018,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,41896,1000 USD
-2019,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,24790,1000 USD
-2020,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,24028,1000 USD
-2021,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,24266,1000 USD
-2022,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,23389,1000 USD
-2023,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,24980,1000 USD
+2019,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,24944,1000 USD
+2020,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,24306,1000 USD
+2021,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,24700,1000 USD
+2022,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,23853,1000 USD
+2023,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,25267,1000 USD
+2024,UKR,ウクライナ,Ukraine,養殖生産額,Aquaculture value,value,33294,1000 USD
 1990,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,537509,1000 USD
 1991,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,537249,1000 USD
 1992,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,632216,1000 USD
@@ -1622,9 +1669,10 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2018,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1331854,1000 USD
 2019,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1287320,1000 USD
 2020,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1211229,1000 USD
-2021,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1277993,1000 USD
-2022,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1533297,1000 USD
-2023,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1488557,1000 USD
+2021,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1278353,1000 USD
+2022,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1533897,1000 USD
+2023,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1663342,1000 USD
+2024,USA,アメリカ,United States of America,養殖生産額,Aquaculture value,value,1575854,1000 USD
 1990,VNM,ベトナム,Viet Nam,養殖生産額,Aquaculture value,value,396252,1000 USD
 1991,VNM,ベトナム,Viet Nam,養殖生産額,Aquaculture value,value,428094,1000 USD
 1992,VNM,ベトナム,Viet Nam,養殖生産額,Aquaculture value,value,462568,1000 USD
@@ -1658,7 +1706,8 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2020,VNM,ベトナム,Viet Nam,養殖生産額,Aquaculture value,value,12681156,1000 USD
 2021,VNM,ベトナム,Viet Nam,養殖生産額,Aquaculture value,value,13261076,1000 USD
 2022,VNM,ベトナム,Viet Nam,養殖生産額,Aquaculture value,value,14870472,1000 USD
-2023,VNM,ベトナム,Viet Nam,養殖生産額,Aquaculture value,value,15325408,1000 USD
+2023,VNM,ベトナム,Viet Nam,養殖生産額,Aquaculture value,value,15531771,1000 USD
+2024,VNM,ベトナム,Viet Nam,養殖生産額,Aquaculture value,value,16733029,1000 USD
 1990,ZAF,南アフリカ,South Africa,養殖生産額,Aquaculture value,value,10381,1000 USD
 1991,ZAF,南アフリカ,South Africa,養殖生産額,Aquaculture value,value,13826,1000 USD
 1992,ZAF,南アフリカ,South Africa,養殖生産額,Aquaculture value,value,11215,1000 USD
@@ -1693,3 +1742,4 @@ year,country_iso3,country_name_ja,country_name_en,item_ja,item_en,indicator,valu
 2021,ZAF,南アフリカ,South Africa,養殖生産額,Aquaculture value,value,93855,1000 USD
 2022,ZAF,南アフリカ,South Africa,養殖生産額,Aquaculture value,value,90473,1000 USD
 2023,ZAF,南アフリカ,South Africa,養殖生産額,Aquaculture value,value,71429,1000 USD
+2024,ZAF,南アフリカ,South Africa,養殖生産額,Aquaculture value,value,63390,1000 USD

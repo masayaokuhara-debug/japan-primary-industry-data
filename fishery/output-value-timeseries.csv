@@ -1,5 +1,5 @@
-﻿年,海面漁業_百万円,海面養殖業_百万円,内水面_百万円,合計_百万円
-year,marine_fishery_million_yen,marine_aquaculture_million_yen,inland_million_yen,total_million_yen
+﻿年,海面漁業_億円,海面養殖業_億円,内水面_億円,合計_億円
+year,marine_fishery_100m_yen,marine_aquaculture_100m_yen,inland_100m_yen,total_100m_yen
 1990,21363,6293,1218,28874
 2000,11416,5242,842,17500
 2010,7988,4613,668,13269

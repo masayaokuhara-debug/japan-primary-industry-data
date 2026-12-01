@@ -1,5 +1,5 @@
-﻿順位,国名,穀物生産量_百万トン,年
-rank,country,cereal_production_million_tons,year
+﻿順位,国名,農業生産額_億USドル,年
+rank,country,production_value_100m_usd,year
 1,中国,13920,2022
 2,インド,5310,2022
 3,アメリカ,3060,2022
