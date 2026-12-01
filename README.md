@@ -25,7 +25,7 @@ Curated CSV datasets on Japan's primary industries
 | `agriculture/food-selfsufficiency-by-item.csv`       | 品目別食料自給率                           | 農水省「食料需給表」                | 最新年    | 年次     |
 | `agriculture/food-selfsufficiency-international.csv` | 主要国の食料自給率比較                     | 農水省試算                          | 最新年    | 年次     |
 | `agriculture/abandoned-farmland-timeseries.csv`      | 耕作放棄地面積の推移                       | e-Stat「農林業センサス」            | 1985–     | 5年      |
-| `fishery/production-timeseries.csv`                  | 漁業・養殖業生産量（海面・内水面）の推移   | 農水省「漁業・養殖業生産統計」      | 1960–2021 | 年次     |
+| `fishery/production-timeseries.csv`                  | 漁業・養殖業生産量（海面・内水面）の推移   | 農水省「漁業・養殖業生産統計」      | 1960–2024 | 年次     |
 | `fishery/census-timeseries.csv`                      | 漁業経営体数・従事者数・平均年齢           | e-Stat「漁業センサス」              | 2003–2018 | 5年      |
 | `fishery/prefecture-ranking.csv`                     | 都道府県別 漁業生産量ランキング            | 農水省「海面漁業生産統計」          | 最新年    | 年次     |
 | `fishery/international-comparison.csv`               | 世界の漁業・養殖業生産量ランキング         | FAO Yearbook                        | 最新年    | 年次     |
